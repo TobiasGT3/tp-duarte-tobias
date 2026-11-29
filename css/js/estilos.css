@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111827;
+  color: #f9fafb;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.encabezado {
+  background-color: #1f2937;
+  padding: 24px 16px;
+  text-align: center;
+  border-bottom: 2px solid #22c55e;
+}
+
+.encabezado h1 {
+  margin-bottom: 6px;
+  color: #4ade80;
+}
+
+.controles {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.controles input,
+.controles button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+}
+
+.controles input {
+  width: 240px;
+}
+
+.controles button {
+  background-color: #22c55e;
+  color: #052e16;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.controles button:hover {
+  background-color: #4ade80;
+}
+
+.contenedor {
+  flex: 1;
+  max-width: 1100px;
+  width: 100%;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.estado {
+  text-align: center;
+  margin-bottom: 16px;
+  color: #93c5fd;
+}
+
+.grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.tarjeta {
+  background-color: #1f2937;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #374151;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.tarjeta-cuerpo {
+  padding: 12px;
+}
+
+.tarjeta-cuerpo h2 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.tarjeta-cuerpo p {
+  font-size: 13px;
+  color: #d1d5db;
+  margin-bottom: 4px;
+}
+
+.pie {
+  background-color: #1f2937;
+  text-align: center;
+  padding: 14px;
+  font-size: 13px;
+  color: #9ca3af;
+  border-top: 1px solid #374151;
+}

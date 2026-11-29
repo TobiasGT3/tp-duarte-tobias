@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explorador Rick and Morty</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Explorador de Rick and Morty</h1>
+    <p>Consulta de personajes desde la API pública</p>
+    <div class="controles">
+      <input type="text" id="buscador" placeholder="Buscar personaje por nombre..." />
+      <button id="btn-cargar" type="button">Cargar personajes</button>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <p id="estado" class="estado"></p>
+    <section id="personajes" class="grilla"></section>
+  </main>
+
+  <footer class="pie">
+    <p>Fundamentos de Desarrollo Web · UCSA · <span id="version">Versión 1.0</span></p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
